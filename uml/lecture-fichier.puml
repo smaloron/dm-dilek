@@ -1,0 +1,37 @@
+@startuml
+start
+
+:Ouvrir le fichier en lecture;
+repeat
+    :Lire une ligne du fichier (readline);
+    if (ligne vide ou None ?) then (oui)
+        break
+    endif
+    :Supprimer les espaces / retours chariot;
+    if (ligne vide ?) then (oui)
+        :Passer à l'itération suivante;
+    else (non)
+        :Séparer par "," en champs;
+        if (nombre de champs != 2 ?) then (oui)
+            :Passer à l'itération suivante;
+        else (non)
+            :Récupérer nom, note;
+            if (nom uniquement des lettres ?) then (oui)
+                -else-
+                :Passer à l'itération suivante;
+            endif
+            :Essayer de convertir la note en float;
+            if (Conversion réussie ?) then (oui)
+                :Ajouter (nom, note) à la liste;
+            else (non)
+                :Passer à l'itération suivante;
+            endif
+        endif
+    endif
+repeat while (pas fin du fichier)
+
+:Fermer le fichier;
+:Retourner la liste de tuples (nom, note);
+stop
+
+@enduml

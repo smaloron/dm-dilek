@@ -1,0 +1,17 @@
+@startuml
+start
+
+:Initialiser x = [0, 1, ..., 20];
+:Initialiser y comme liste vide;
+:Pour i de 0 à 20;
+repeat
+    :Appeler intervalles(notes, i, i+1) et ajouter résultat à y;
+    :Passer à l'intervalle suivant;
+    repeat while (i <= 20)
+
+
+:Tracer le graphique avec plt.plot(x, y);
+:Ajouter labels et titre;
+:Afficher le graphique (plt.show());
+stop
+@enduml

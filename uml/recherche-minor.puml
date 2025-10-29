@@ -1,0 +1,21 @@
+@startuml
+start
+
+if (La liste de tuples est vide ?) then (oui)
+    :Retourner None;
+    stop
+else (non)
+    :Initialiser min_tuple au premier élément;
+    :Parcourir chaque (nom, note) de la liste;
+    repeat
+        if (note < note de min_tuple ?) then (oui)
+            :min_tuple = (nom, note);
+        endif
+        :Passer au tuple suivant;
+    repeat while (tuples restants)
+
+    :Retourner min_tuple (nom, note minimale);
+    stop
+endif
+
+@enduml

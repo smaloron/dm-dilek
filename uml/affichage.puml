@@ -1,0 +1,13 @@
+@startuml
+start
+
+:Trier la liste de tuples par note décroissante;
+:Parcourir chaque (nom, note) de la liste triée;
+repeat
+    :Afficher "nom : note";
+    :Passer au tuple suivant;
+repeat while (tuples restants)
+
+
+stop
+@enduml

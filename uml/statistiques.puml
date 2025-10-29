@@ -1,0 +1,24 @@
+@startuml
+start
+
+if (La liste de tuples est vide ?) then (oui)
+    :Afficher "Aucune note trouvée.";
+    stop
+else (non)
+    :Appeler note_maximale, stocker résultat dans major;
+    :Appeler note_minimale, stocker résultat dans minor;
+    :Initialiser s = 0;
+    :Parcourir chaque (nom, note) de la liste;
+    repeat
+        :Ajouter note à s;
+        :Passer au tuple suivant;
+    repeat while (tuples restants)
+
+    :Calculer la moyenne = s / nombre de tuples;
+    :Afficher la moyenne;
+    :Afficher note la plus basse (minor[1]) et l'étudiant (minor[0]);
+    :Afficher note la plus haute (major[1]) et l'étudiant (major[0]);
+    stop
+endif
+
+@enduml

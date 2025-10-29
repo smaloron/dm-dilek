@@ -1,0 +1,13 @@
+@startuml
+start
+
+:Pour i de 0 à 20;
+repeat
+    :Appeler intervalles(notes, i, i+1) et stocker le nombre nb;
+    :Afficher "Notes >= i et < i+1 : nb";
+    :Passer à l'intervalle suivant;
+repeat while (i <= 20)
+
+
+stop
+@enduml

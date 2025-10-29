@@ -1,0 +1,19 @@
+@startuml
+start
+
+:Initialiser noms comme liste vide;
+:Initialiser notes comme liste vide;
+
+:Parcourir chaque (nom, note) dans la liste de tuples;
+repeat
+    if (Encore un tuple ?) then (oui)
+        :Ajouter nom à la liste noms;
+        :Ajouter note à la liste notes;
+        :Passer au tuple suivant;
+    endif
+repeat while (tuples restants)
+
+
+:Afficher ou utiliser les listes noms et notes;
+stop
+@enduml

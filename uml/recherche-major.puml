@@ -1,0 +1,21 @@
+@startuml
+start
+
+if (La liste de tuples est vide ?) then (oui)
+    :Retourner None;
+    stop
+else (non)
+    :Initialiser max_tuple au premier élément;
+    :Parcourir chaque (nom, note) de la liste;
+    repeat
+        if (note > note de max_tuple ?) then (oui)
+            :max_tuple = (nom, note);
+        endif
+        :Passer au tuple suivant;
+    repeat while (tuples restants)
+
+    :Retourner max_tuple (nom, note maximale);
+    stop
+endif
+
+@enduml

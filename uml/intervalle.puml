@@ -1,0 +1,16 @@
+@startuml
+start
+
+:Initialiser compteur à 0;
+:Parcourir chaque note dans la liste;
+repeat
+    if (note >= min_note et note <= max_note ?) then (oui)
+        :Incrémenter compteur de 1;
+    endif
+    :Passer à la note suivante;
+    repeat while (notes restantes)
+
+
+:Retourner compteur;
+stop
+@enduml
